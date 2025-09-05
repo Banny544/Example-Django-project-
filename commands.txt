@@ -1,0 +1,48 @@
+# 1. Apply database migrations (first time)
+python manage.py migrate
+
+# 2. Start the development server
+python manage.py runserver
+
+# 3. Create an admin superuser (to log into /admin)
+python manage.py createsuperuser
+
+
+http://127.0.0.1:8000/
+ → your homepage
+
+http://127.0.0.1:8000/about/
+ → your About page
+
+http://127.0.0.1:8000/admin/
+ → Django admin (with superuser)
+
+djangoprojects ( is the project folder where all html and python files are saved)
+DjangoProject is the (admin file kinda it has the urls and everything else )
+homepage is where the homepage is located
+(http://127.0.0.1:8000)
+(http://127.0.0.1:8000/about/)
+
+You keep everything in the same places:
+
+Homepage/templates/ → all your HTML files (one file for each page)
+
+Homepage/views.py → one function for each page
+
+Homepage/urls.py → one path for each page
+
+Homepage/static/ → CSS, images, and JavaScript shared across all pages
+
+Steps to add a new page:
+
+Make a new HTML file in Homepage/templates/
+Example: contact.html
+
+Add a new function in Homepage/views.py
+Example: contact()
+
+Add a new URL in Homepage/urls.py
+Example: path("contact/", views.contact)
+
+Run the server and go to the new link
+Example: http://127.0.0.1:8000/contact/
